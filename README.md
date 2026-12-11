@@ -1,6 +1,6 @@
 # Code in Place 2026 – My Journey as a Section Leader
 
-[![Official Code in Place](https://img.shields.io/badge/Official-Code%20in%20Place-red)](https://codeinplace.stanford.edu/) ![Section Leader](https://img.shields.io/badge/Section%20Leader-Active-brightgreen) ![Weeks](https://img.shields.io/badge/Weeks-6-blue) 
+[![Official Code in Place](https://img.shields.io/badge/Official-Code%20in%20Place-red)](https://codeinplace.stanford.edu/) ![Section Leader](https://img.shields.io/badge/Section%20Leader-Active-brightgreen) 
 
 Hi! I'm Ayesha Saleem, a Section Leader for Stanford's **Code in Place 2026**.
 
