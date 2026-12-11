@@ -1,6 +1,6 @@
 # Code in Place 2026 – My Journey as a Section Leader
 
-[![Official Code in Place](https://img.shields.io/badge/Official-Code%20in%20Place-red)](https://codeinplace.stanford.edu/) ![Section Leader](https://img.shields.io/badge/Section%20Leader-Active-brightgreen) ![Weeks](https://img.shields.io/badge/Weeks-6-blue) ![Emerson%20First](https://img.shields.io/badge/First%20from-Emerson%20University-orange)
+[![Official Code in Place](https://img.shields.io/badge/Official-Code%20in%20Place-red)](https://codeinplace.stanford.edu/) ![Section Leader](https://img.shields.io/badge/Section%20Leader-Active-brightgreen) ![Weeks](https://img.shields.io/badge/Weeks-6-blue) 
 
 Hi! I'm Ayesha Saleem, a Section Leader for Stanford's **Code in Place 2026**.
 
@@ -43,8 +43,6 @@ That was the first big moment: seeing the application, the confetti, and the wor
 The announcement meant a lot for a few reasons. Code in Place is Stanford University’s global CS education initiative, and this year nearly 2,000 applicants were reviewed for section leader spots. I’ll be teaching Python for six weeks, supporting students across the world, and stepping into a role with real responsibility.
 
 > It also felt deeply personal because I became the **first student from [Emerson University Multan](https://eum.edu.pk/)** to be selected.
-
-I’m grateful to my HOD Professor [DR. Sohail Raza](https://eum.edu.pk/faculty-profile/dr-sohail-raza/) for always backing us, and to Emerson University Multan for being the kind of place that lets you dream a little bigger.
 
 ### Then came the profile and the section space
 
@@ -92,11 +90,7 @@ My students have come from: USA <img src="https://flagcdn.com/us.svg" width="18"
 
 The feedback captured that shift perfectly: patient, clear, supportive. No complaints. That hit different.
 
-I am excited for week 5.
-
 ## A closing note
-
-## From student to section leader — my experience
 
 ### Application
 
@@ -105,14 +99,6 @@ The journey began with an application that felt both exciting and daunting. I re
 ### Training
 
 The training sessions were invaluable. They equipped me with the tools and confidence to lead effectively.
-
-### Imposter syndrome
-
-I often felt like an imposter, questioning my abilities. But with each session, I learned to embrace my role.
-
-### Real talk
-
-Teaching is not just about sharing knowledge; it's about connecting with students and understanding their struggles.
 
 ### Bottom line
 
